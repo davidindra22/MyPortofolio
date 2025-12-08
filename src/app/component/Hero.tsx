@@ -15,13 +15,13 @@ export default function Hero() {
         </p>
         <p>Hi! I&apos;m Davied Indra Rachman</p>
         <p>
-          Saya adalah mahasiswa semester 8 yang sedang menempuh pendidikan
-          Sarjana Sistem Informasi dengan minat dalam web development. Memiliki
-          keinginan kuat untuk mengembangkan keterampilan dan menambah
-          pengalaman di bidang tersebut. Mampu berkomunikasi dengan baik serta
-          bekerja dalam tim maupun secara mandiri untuk mencapai tujuan
-          organisasi. Dengan semangat belajar yang tinggi, saya selalu berupaya
-          menemukan solusi inovatif dalam pengembangan teknologi informasi.
+          Saya adalah mahasiswa lulusan Sarjana Sistem Informasi dengan minat
+          dalam web development. Memiliki keinginan kuat untuk mengembangkan
+          keterampilan dan menambah pengalaman di bidang tersebut. Mampu
+          berkomunikasi dengan baik serta bekerja dalam tim maupun secara
+          mandiri untuk mencapai tujuan organisasi. Dengan semangat belajar yang
+          tinggi, saya selalu berupaya menemukan solusi inovatif dalam
+          pengembangan teknologi informasi.
         </p>
         <p>
           Dengan keahlian yang saya miliki, saya berusaha semaksimal mungkin
